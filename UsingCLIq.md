@@ -1,5 +1,5 @@
 # Introduction #
-If you have not installed CLIq, please follow the [Installation](Installation.md) instructions.
+If you have not installed CLIq, please follow the [Installation](https://github.com/theswamis/dataloadercliq/wiki/Installation) instructions.
 
 # Configuration #
 To configure proxy support, enter your proxy settings in `cliq.properties`:
