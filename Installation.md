@@ -12,4 +12,4 @@ https://github.com/theswamis/dataloadercliq/releases
   1. Unzip cliq.zip into your `cliq-home` directory (Overwrite any existing CLIq files).  Typically this is:
 
 # Using CLIq #
-See [https://github.com/theswamis/dataloadercliq/wiki/UsingCLIq](UsingCLIq.md) for usage instructions.
+See [UsingCliq](https://github.com/theswamis/dataloadercliq/wiki/UsingCLIq) for usage instructions.
