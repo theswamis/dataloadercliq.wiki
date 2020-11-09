@@ -6,19 +6,19 @@
 ```
 vijay-swamidasss-imac:~ vijayswamidass$ mkdir /Users/vijayswamidass/dataloader
 ```
-  1. Copy `dataloader-xx.0-uber.jar` (from step #1) to the dataloader directory
-  1. [Download and install CLIq](http://code.google.com/p/dataloadercliq/wiki/Installation) into the dataloader directory.  You should see:
+  2. Copy `dataloader-xx.0-uber.jar` (from step #1) to the dataloader directory
+  3. [Download and install CLIq](http://code.google.com/p/dataloadercliq/wiki/Installation) into the dataloader directory.  You should see:
 ```
 vijay-swamidasss-imac:dataloader vijayswamidass$ pwd
 /Users/vijayswamidass/dataloader
 vijay-swamidasss-imac:dataloader vijayswamidass$ ls
 DataLoader.jar	cliq
 ```
-  1. Change to the cliq directory:
+  4. Change to the cliq directory:
 ```
 vijay-swamidasss-imac:dataloader vijayswamidass$ cd cliq
 ```
-  1. Run CLIq:
+  5. Run CLIq:
 ```
 vijay-swamidasss-imac:cliq vijayswamidass$ ./cliq.sh
 Loading GUI...
